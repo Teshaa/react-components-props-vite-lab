@@ -1,4 +1,4 @@
-# Putting it All Together: Components and Props
+<!--# Putting it All Together: Components and Props
 
 ## Learning Goals
 
@@ -91,4 +91,31 @@ If the article takes 30 minutes or longer to read:
   should display "🍱🍱🍱🍱🍱🍱🍱 61 min read".
 
 There aren't tests for this feature, so you'll have to rely on running the code
-in the browser to see if your implementation works!
+in the browser to see if your implementation works!-->
+# Underreacted: React Blog
+
+A blog site built in React with Vite.
+
+## How to run
+
+Open a terminal inside the project folder, then:
+
+1. Install the dependencies:
+   `npm install`
+2. Start the app:
+   `npm run dev`
+   Then open <http://localhost:5173> in your browser.
+3. Run the tests:
+   `npm test`
+
+## Components
+
+- **App**: top-level component, passes data down. Children: Header, About, ArticleList
+- **Header**: blog name. Parent: App
+- **About**: logo and description. Parent: App
+- **ArticleList**: list of posts. Parent: App. Child: Article
+- **Article**: one post, with title, date, preview and minutes to read. Parent: ArticleList
+
+## Screenshots
+
+![Blog home page](images/blog-screenshot.png)
